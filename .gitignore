@@ -1,0 +1,8 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+.ci-tools/
+.vs/
+*.csproj
+*.sln
